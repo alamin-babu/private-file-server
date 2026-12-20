@@ -9,7 +9,7 @@ login, multi-user roles and optional 2FA. No server bill, no port forwarding,
 no database. Your PC must stay on while in use — that's the only trade-off.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Dependencies: none](https://img.shields.io/badge/Dependencies-none-brightgreen.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20·%20macOS%20·%20Linux-lightgrey.svg)](#)
 
@@ -136,7 +136,7 @@ python -m unittest discover -s tests -v   # 30 end-to-end tests, no dependencies
 python -m py_compile server.py
 ```
 
-CI: Ubuntu + Windows, Python 3.9 & 3.13. See [`CONTRIBUTING.md`](CONTRIBUTING.md) ·
+CI: Ubuntu + Windows, Python 3.11–3.13. See [`CONTRIBUTING.md`](CONTRIBUTING.md) ·
 [`SECURITY.md`](SECURITY.md) · [`CHANGELOG.md`](CHANGELOG.md)
 
 ```

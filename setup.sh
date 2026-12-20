@@ -8,7 +8,7 @@ echo "  Private File Server - one-time setup"
 echo "============================================"
 
 if ! command -v python3 >/dev/null 2>&1; then
-    echo "[X] python3 was not found. Install Python 3.9+ first:"
+    echo "[X] python3 was not found. Install Python 3.11+ first:"
     echo "    macOS:  brew install python   (or python.org installer)"
     echo "    Debian: sudo apt install python3"
     exit 1

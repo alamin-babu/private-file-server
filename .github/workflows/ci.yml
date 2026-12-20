@@ -12,8 +12,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
-        python-version: ["3.9", "3.13"]
+        # Pinned images: *-latest rolls to new OS releases that drop old
+        # Pythons (e.g. Ubuntu 26.04 has no 3.9 build), breaking CI.
+        os: [ubuntu-24.04, windows-2022]
+        python-version: ["3.11", "3.12", "3.13"]
 
     steps:
       - uses: actions/checkout@v4

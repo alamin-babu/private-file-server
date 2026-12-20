@@ -10,7 +10,7 @@ Thanks for your interest! Contributions of all sizes are welcome.
   uploads needs extra care — see the security notes in `README.md` and
   `SECURITY.md`. If you're unsure about a change, open an issue first.
 - Keep Windows scripts (`.bat` / `.ps1`) and the cross-platform core in sync:
-  `server.py` must run anywhere Python 3.9+ runs.
+  `server.py` must run anywhere Python 3.11+ runs.
 
 ## Getting started
 

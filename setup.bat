@@ -10,7 +10,7 @@ echo.
 where python >nul 2>&1
 if errorlevel 1 (
     echo [X] Python was not found.
-    echo     Install Python 3.9+ from https://python.org
+    echo     Install Python 3.11+ from https://python.org
     echo     IMPORTANT: tick "Add python.exe to PATH" during install.
     pause
     exit /b 1
