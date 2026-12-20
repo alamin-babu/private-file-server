@@ -1,0 +1,23 @@
+{
+  "_comment": "TEMPLATE ONLY - do not use this file directly. Run 'python server.py --setup' (or setup.bat / setup.sh) to generate a real config.json with your own password hash. Never commit config.json.",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "max_upload_mb": 2048,
+  "max_storage_mb": 0,
+  "session_hours": 168,
+  "audit_log": "data/audit.log",
+  "users": [
+    {
+      "username": "admin",
+      "role": "admin",
+      "disabled": false,
+      "salt": "generated-by-setup",
+      "password_hash": "generated-by-setup",
+      "iterations": 600000,
+      "totp_secret": null,
+      "totp_enabled": false,
+      "recovery_hashes": [],
+      "created_at": "generated-by-setup"
+    }
+  ]
+}

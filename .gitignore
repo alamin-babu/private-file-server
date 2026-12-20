@@ -1,0 +1,35 @@
+# --- Secrets & personal state: NEVER commit these ---
+config.json
+permanent-url.txt
+.env
+.env.*
+!.env.example
+
+# --- Your files (only the placeholder README is tracked) ---
+shared/*
+!shared/README.txt
+
+# --- Local server state: audit log, backups (owner-only telemetry) ---
+data/*
+!data/.gitkeep
+
+# --- Downloaded binaries (scripts fetch these on first run) ---
+tools/*.exe
+tools/cloudflared.exe
+tools/tailscale-setup.exe
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Logs / temp ---
+*.log
+.upload-*.tmp
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
